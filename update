@@ -26,7 +26,6 @@ show ~/install-deno
 show ~/install-rust
 show ~/install-golang
 show ~/install-terraform
-show ~/install-ollama-models
 show mise reshim
 show sdkmanager --update
 show tldr --update
