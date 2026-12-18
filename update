@@ -30,7 +30,6 @@ show mise reshim
 show sdkmanager --update
 show tldr --update
 show uv tool upgrade --all
-show code --update-extensions
 #show gem update --system
 #show gem update
 #show bundle update
